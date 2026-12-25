@@ -1,6 +1,6 @@
 <!doctype html>
 <!--
-  Link-preview / social-preview card for Around the World in 80 JUGs.
+  Link-preview / social-preview card for 50 States and 50 JUGs.
   Edit the texts below (kicker, title, lede, url), then render it at the exact size with Playwright:
     npx playwright install chromium   # once
     npx playwright screenshot --viewport-size "1200, 630" --wait-for-timeout 2000 "file://$PWD/branding/og-card.html" og.png      # -> static/og-image.jpg
@@ -20,12 +20,12 @@ display:flex;align-items:center;justify-content:center}
 .card{display:flex;align-items:center;gap:56px;padding:0 90px;width:100%}
 svg{width:250px;height:333px;flex:none;filter:drop-shadow(6px 8px 0 rgba(122,75,42,.25))}
 .kicker{font-family:"Special Elite",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--sepia);font-size:22px}
-h1{font-family:"Playfair Display",serif;font-weight:800;font-size:92px;line-height:1.02;margin:14px 0 10px}
+h1{font-family:"Playfair Display",serif;font-weight:800;font-size:88px;line-height:1.02;margin:14px 0 10px}
 h1 .in{font-style:italic;font-weight:600;font-size:.6em}
-h1 .eighty{color:var(--burgundy)}
+h1 .goal{color:var(--burgundy)}
 .orn{color:var(--brass);font-size:26px;letter-spacing:.4em}
-.lede{font-size:27px;line-height:1.4;margin-top:10px;max-width:700px}
-.url{font-family:"Special Elite",monospace;color:var(--navy);font-size:24px;margin-top:18px}
+.lede{font-size:25px;line-height:1.4;margin-top:10px;max-width:700px}
+.url{font-family:"Special Elite",monospace;color:var(--navy);font-size:23px;margin-top:18px}
 </style></head><body><div class="frame"></div><div class="card">
 <svg viewBox="0 0 120 160">
   <path d="M60 4C28 4 8 28 8 56c0 28 28 48 38 62h28c10-14 38-34 38-62C112 28 92 4 60 4z" fill="#7b1e1e" stroke="#2b1d0e" stroke-width="3"/>
@@ -36,8 +36,8 @@ h1 .eighty{color:var(--burgundy)}
   <rect x="46" y="136" width="28" height="18" rx="2" fill="#7a4b2a" stroke="#2b1d0e" stroke-width="2.5"/>
   <path d="M46 143h28" stroke="#2b1d0e" stroke-width="1.5"/>
 </svg>
-<div><p class="kicker">The Voyage of Luiz Real &amp; Companions</p>
-<h1>Around the World <span class="in">in</span> <span class="eighty">80</span> JUGs</h1>
+<div><p class="kicker">The Journey of Nitin Avula &amp; Companions</p>
+<h1><span class="goal">50</span> States <span class="in">and</span> <span class="goal">50</span> JUGs</h1>
 <p class="orn">❦ ✦ ❦</p>
-<p class="lede">Visiting Java User Groups to help developers become better software engineers in the age of AI.</p>
-<p class="url">80jugs.thecommunity.dev</p></div></div></body></html>
+<p class="lede">Visiting Java User Groups across 50 states to share modern Java in the trenches, enterprise architecture, AI, and engineering leadership.</p>
+<p class="url">nitinavula.github.io/50-states-50-jugs</p></div></div></body></html>

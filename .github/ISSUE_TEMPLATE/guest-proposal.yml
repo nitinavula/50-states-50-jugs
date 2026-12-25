@@ -1,16 +1,16 @@
 name: Guest proposal
-description: Join a stop on the journey as a co-speaker or guest
+description: Join a stop on the 50 States and 50 JUGs journey as a co-speaker or guest
 title: "Guest proposal: "
 labels: ["guest-proposal"]
 body:
   - type: markdown
     attributes:
       value: |
-        > **⚠️ This issue is public.** Anyone can read it. Please don't include phone numbers, personal email addresses, home addresses, meeting passwords or private links. Send private details to luiz@luizreal.com once Luiz replies.
+        > **⚠️ This issue is public.** Anyone can read it. Please don't include phone numbers, personal email addresses, home addresses, meeting passwords or private links. Send private details to avula.nitin@gmail.com once Nitin replies.
 
-        Welcome! This form is for Java Champions, JUG leaders, speakers, authors, and practitioners who care about software engineering fundamentals.
+        Welcome! This form is for Java Champions, JUG leaders, speakers, authors, and enterprise practitioners who want to join a stop on **50 States and 50 JUGs**.
 
-        The session is usually a live conversation, so no fancy slides are needed. A call to action is OK, but the session isn't commercial.
+        Sessions can be a co-presented talk or a live conversation, so fancy slides aren't required. Sharing a community call to action is welcome, provided the session stays non-commercial.
   - type: input
     id: guest_name
     attributes:
@@ -37,15 +37,15 @@ body:
     attributes:
       label: Topics you'd like to discuss
       options:
-        - label: Software design and clean, maintainable code
-        - label: Modern Java and the JVM ecosystem
-        - label: Testing strategies and test-driven development
-        - label: Software architecture and trade-offs
-        - label: Debugging and observability
-        - label: Requirements, communication, and working with product teams
-        - label: Critical thinking and reviewing AI-generated code
-        - label: Career growth and learning in the age of AI
-        - label: Building and growing developer communities
+        - label: Modern Java (JDK 26 & 27 features in the trenches)
+        - label: Staying current with rapid JDK release cycles in enterprise systems
+        - label: Distributed systems and scalable enterprise architecture
+        - label: Spring ecosystem and cloud-native infrastructure
+        - label: Bridging enterprise Java architecture and Generative AI
+        - label: JVM runtime performance, GC, and security hardening
+        - label: Technical leadership and architectural decision-making
+        - label: Career visibility and growth for experienced Java engineers
+        - label: Building and growing Java User Groups and developer communities
   - type: textarea
     id: other_topics
     attributes:
@@ -53,7 +53,7 @@ body:
   - type: input
     id: jug_preference
     attributes:
-      label: A JUG or session you'd like to join (optional)
+      label: A JUG or state stop you'd like to join (optional)
   - type: input
     id: timezone
     attributes:
@@ -63,8 +63,8 @@ body:
   - type: input
     id: contact
     attributes:
-      label: How can Luiz reach you? (public contact)
-      description: A GitHub handle or public profile (LinkedIn, X, JUG website). Please don't post email addresses or phone numbers here; Luiz will reach out and you can continue by email.
+      label: How can Nitin reach you? (public contact)
+      description: A GitHub handle or public profile (LinkedIn, X, JUG website). Please don't post email addresses or phone numbers here; Nitin will reach out and you can continue by email.
     validations:
       required: true
   - type: checkboxes
@@ -72,7 +72,7 @@ body:
     attributes:
       label: Before you submit
       options:
-        - label: I understand the session is a live conversation in English
+        - label: I understand the session is delivered in English
           required: true
         - label: Any call to action I share will be non-commercial
           required: true

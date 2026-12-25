@@ -1,21 +1,17 @@
 # `github` (optional): GitHub username; the site shows its avatar as the portrait.
 guests:
-  - name: Luiz Real
-    github: lgsreal
-    role: Host · Forward Deployed Engineer · Oracle ACE · JUG Leader · Author
+  - name: Nitin Avula
+    github: nitinavula
+    role: Host · Senior Principal Staff Engineer · Speaker · Writer · Mentor
     sessions: All
     links:
-      - { label: GitHub, url: "https://github.com/lgsreal" }
-      - { label: LinkedIn, url: "https://www.linkedin.com/in/lgsreal/" }
-  - name: Professor Isidro
-    github: professorisidro
-    role: Professor · Java Champion
-    sessions: Quarkus Club, Out of the Box Developer Podcast, Tamilnadu JUG, Naija JUG, Leitura Dev (upcoming), JUG Tunisia (upcoming)
-    links:
-      - { label: LinkedIn, url: "https://www.linkedin.com/in/professor-isidro-phd/" }
+      - { label: GitHub, url: "https://github.com/nitinavula" }
+      - { label: LinkedIn, url: "https://www.linkedin.com/in/nitin-avula-22a14b40/" }
+      - { label: Substack, url: "https://nitinavula.substack.com/" }
+      - { label: X, url: "https://x.com/nitin_avula" }
   - name: Bruno Souza
     github: brjavaman
-    role: Java Champion
-    sessions: Chicago JUG (Career), JCON Europe 2027 (upcoming)
+    role: Java Champion · Founder of SouJava · Creator of Code4.Life
+    sessions: TriJUG, Garden State JUG
     links:
       - { label: LinkedIn, url: "https://www.linkedin.com/in/brjavaman/" }

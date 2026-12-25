@@ -1,16 +1,16 @@
 name: JUG invitation
-description: Invite Luiz Real to bring Around the World in 80 JUGs to your Java User Group
+description: Invite Nitin Avula to bring 50 States and 50 JUGs to your Java User Group
 title: "JUG invitation: "
 labels: ["jug-invitation"]
 body:
   - type: markdown
     attributes:
       value: |
-        > **⚠️ This issue is public.** Anyone can read it. Please don't include phone numbers, personal email addresses, home addresses, meeting passwords or private links. Send private details to luiz@luizreal.com once Luiz replies.
+        > **⚠️ This issue is public.** Anyone can read it. Please don't include phone numbers, personal email addresses, home addresses, meeting passwords or private links. Send private details to avula.nitin@gmail.com once Nitin replies.
 
-        Welcome! Thanks for inviting Luiz Real to your Java User Group.
+        Welcome! Thanks for inviting Nitin Avula to your Java User Group as part of **50 States and 50 JUGs**.
 
-        The suggested talk is *How to Become a Better Software Engineer in the Age of AI*, or another [talk from the journey](https://80jugs.thecommunity.dev/#talks). Sessions are flexible 45–60 minutes plus Q&A and can be an online talk or fireside chat, optionally with a guest co-speaker. Use your JUG's usual streaming platform. Recording is welcome if your JUG allows it. Sessions are delivered in English only.
+        The suggested talk is *Java 26 and 27 in the Trenches: New Features and the Art of Staying Current*, or another [talk from the journey](https://nitinavula.github.io/50-states-50-jugs/#talks). Sessions are flexible 45–60 minutes plus Q&A and can be an online or in-person talk or fireside chat, optionally with a guest co-speaker. Recording is welcome if your JUG allows it. Sessions are delivered in English.
   - type: input
     id: jug_name
     attributes:
@@ -20,7 +20,7 @@ body:
   - type: input
     id: location
     attributes:
-      label: City / country
+      label: City / US State (or Country)
     validations:
       required: true
   - type: input
@@ -32,11 +32,11 @@ body:
     attributes:
       label: Topic
       options:
-        - Fundamentals — How to Become a Better Software Engineer in the Age of AI (main talk)
-        - "Refactoring — Refactor Today: Build Faster Tomorrow"
-        - "AI-First SDLC — The Future of Java Development: An AI-First SDLC"
-        - "People-First — People-First Software Engineering: 10x Your Team's Delivery with AI Agents"
-        - Career — Grow Your Dev Career Building Visibility in the Java Community
+        - "Modern Java — Java 26 and 27 in the Trenches: New Features and the Art of Staying Current (main talk)"
+        - "Staying Current — The Art of Staying Current"
+        - "Architecture — Scalable Enterprise Java: Distributed Systems and Cloud Architecture in Practice"
+        - "Java & AI — Bridging Enterprise Java Architecture and Generative AI"
+        - "Leadership & Career — Beyond Senior Dev: Growing Visibility, Confidence, and Impact as a Java Engineering Leader"
         - Not sure yet — let's talk
     validations:
       required: true
@@ -45,7 +45,7 @@ body:
     attributes:
       label: Proposed dates and times
       description: Propose a few options in your local time zone with the UTC offset.
-      placeholder: "2026-03-12 19:00 (UTC-3)"
+      placeholder: "2027-02-18 18:30 (UTC-5)"
     validations:
       required: true
   - type: dropdown
@@ -54,6 +54,7 @@ body:
       label: Format
       options:
         - Online talk
+        - In-person talk
         - Fireside chat
         - Not sure yet
     validations:
@@ -65,8 +66,8 @@ body:
   - type: input
     id: platform
     attributes:
-      label: Streaming platform
-      placeholder: Zoom, Google Meet, StreamYard, YouTube Live…
+      label: Streaming platform or venue
+      placeholder: Zoom, Google Meet, StreamYard, YouTube Live, or in-person venue…
     validations:
       required: true
   - type: dropdown
@@ -88,7 +89,7 @@ body:
     id: organizer_contact
     attributes:
       label: Organizer name and public contact
-      description: A GitHub handle or public profile (LinkedIn, X, JUG website). Please don't post email addresses or phone numbers here; Luiz will reach out and you can continue by email.
+      description: A GitHub handle or public profile (LinkedIn, X, JUG website). Please don't post email addresses or phone numbers here; Nitin will reach out and you can continue by email.
     validations:
       required: true
   - type: textarea
@@ -102,9 +103,9 @@ body:
       options:
         - label: I understand sessions are delivered in English
           required: true
-        - label: I'll send the streaming link and a quick tech-check slot by email (luiz@luizreal.com), not in this issue
+        - label: I'll send the streaming link (or venue details) and a quick tech-check slot by email (avula.nitin@gmail.com), not in this issue
           required: true
   - type: markdown
     attributes:
       value: |
-        Luiz will reply on this issue to confirm details, and your JUG will be added to the journey.
+        Nitin will reply on this issue to confirm details, and your JUG will be added to the journey.

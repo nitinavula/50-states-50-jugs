@@ -4,37 +4,15 @@
 # virtual: true = every visit so far was online (hollow pin).
 regions:
   # Where each region's "NAME · count" label sits on the map.
-  - { name: Brazil, lat: -28, lon: -22, anchor: start }
-  - { name: North America, lat: 51, lon: -86, anchor: middle }
+  - { name: United States, lat: 51, lon: -96, anchor: middle }
+  - { name: Brazil, lat: -28, lon: -30, anchor: start }
   - { name: India, lat: 30, lon: 80, anchor: middle }
-  - { name: Africa, lat: 22, lon: 2, anchor: middle }
-  - { name: Europe, lat: 53, lon: 19, anchor: middle }
-  - { name: Peru, lat: -14, lon: -84, anchor: end }
 
 ports:
-  - { jug: SouJava Brasília, city: "Brasília, Brazil", region: Brazil, lat: -15.79, lon: -47.88 }
-  # Pulled west from Campinas so its pin isn't hidden by the São Paulo pins.
-  - { jug: SouJava Campinas, city: "Campinas, Brazil", region: Brazil, lat: -22.5, lon: -53.0 }
-  - { jug: Brasil JUG, city: "Recife, Brazil", region: Brazil, lat: -8.05, lon: -34.88 }
-  - { jug: Quarkus Club, city: "São Paulo, Brazil", region: Brazil, lat: -23.55, lon: -46.63 }
-  # Nudged slightly from São Paulo's centre so it doesn't sit under Quarkus Club.
-  - { jug: São Paulo Java Meetup, city: "São Paulo, Brazil", region: Brazil, lat: -23.0, lon: -46.0 }
-  # Nudged southwest from São Paulo's centre so it doesn't sit under nearby pins.
-  - { jug: Leitura Dev, city: "São Paulo, Brazil", region: Brazil, lat: -25.5, lon: -50.5 }
-  - { jug: UaiJUG, city: "Uberlândia, Brazil", region: Brazil, lat: -18.92, lon: -48.28, virtual: true }
-  - { jug: Java Noroeste JUG, city: "São José do Rio Preto, Brazil", region: Brazil, lat: -20.81, lon: -49.38 }
-  - { jug: Java Amazonas JUG, city: "Manaus, Brazil", region: Brazil, lat: -3.12, lon: -60.02, virtual: true }
-  - { jug: Java Maple Leafs, city: "Toronto, Canada", region: North America, lat: 43.65, lon: -79.38, virtual: true }
-  - { jug: Orlando JUG, city: "Orlando, USA", region: North America, lat: 28.54, lon: -81.38 }
-  - { jug: Chicago JUG, city: "Chicago, USA", region: North America, lat: 41.88, lon: -87.63 }
-  - { jug: Houston JUG, city: "Houston, USA", region: North America, lat: 29.76, lon: -95.37 }
-  - { jug: Garden State JUG, city: "New Jersey, USA", region: North America, lat: 40.06, lon: -74.41 }
-  - { jug: JCON, city: "Atlanta, USA", region: North America, lat: 33.75, lon: -84.39 }
+  # Slight East Coast spacing adjustments so neighbouring pins remain distinct on the world map.
+  - { jug: Boston Java Users ACM Chapter, city: "Boston, MA, USA", region: United States, lat: 43.2, lon: -70.2 }
+  - { jug: Garden State JUG, city: "New Jersey, USA", region: United States, lat: 40.8, lon: -73.2 }
+  - { jug: Philly JUG, city: "Philadelphia, PA, USA", region: United States, lat: 39.8, lon: -77.2 }
+  - { jug: TriJUG, city: "Research Triangle, NC, USA", region: United States, lat: 35.5, lon: -78.8 }
+  - { jug: GO JAVA JUG, city: "Goiânia, Brazil", region: Brazil, lat: -16.69, lon: -49.26, virtual: true }
   - { jug: Tamilnadu JUG, city: "Chennai, India", region: India, lat: 13.08, lon: 80.27, virtual: true }
-  # Country centre; the JUG lists no single home city.
-  - { jug: Naija JUG, city: "Nigeria", region: Africa, lat: 9.08, lon: 8.68, virtual: true }
-  - { jug: PeruJUG, city: "Lima, Peru", region: Peru, lat: -12.09, lon: -77.06, virtual: true }
-  - { jug: JUG Tunisia, city: "Tunis, Tunisia", region: Africa, lat: 36.81, lon: 10.18, virtual: true }
-  # Nudged northeast of Atlanta so it doesn't sit under the JCON pin.
-  - { jug: AJUG, city: "Atlanta, USA", region: North America, lat: 34.5, lon: -80.5 }
-  - { jug: Java User Group Oberpfalz, city: "Cologne, Germany", region: Europe, lat: 50.94, lon: 6.96 }

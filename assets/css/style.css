@@ -64,7 +64,7 @@ h1 {
   margin: .4rem 0 0; letter-spacing: .01em;
 }
 h1 .in { font-style: italic; font-weight: 600; font-size: .6em; color: var(--sepia); }
-h1 .eighty { color: var(--burgundy); }
+h1 .goal { color: var(--burgundy); }
 .ornament { color: var(--brass); letter-spacing: .5em; margin: .6rem 0; }
 .lede { font-size: 1.15rem; max-width: 40rem; margin: 0 auto .6rem; }
 .motto { font-style: italic; color: var(--sepia); max-width: 38rem; margin: 0 auto; }
@@ -145,10 +145,10 @@ blockquote { margin: 0 0 .8rem; padding: .2rem 0 .2rem 1rem; border-left: 3px so
   display: inline-block; font: .72rem var(--type); letter-spacing: .08em; text-transform: uppercase;
   padding: .1rem .45rem; border: 1.5px solid currentColor; border-radius: 2px; vertical-align: middle;
 }
-.tag-fundamentals { color: var(--navy); }
-.tag-refactoring { color: var(--burgundy); }
-.tag-ai-first-sdlc { color: var(--green); }
-.tag-people-first { color: var(--teal); }
+.tag-modern-java { color: var(--navy); }
+.tag-staying-current { color: var(--burgundy); }
+.tag-architecture { color: var(--teal); }
+.tag-java-ai { color: var(--green); }
 .tag-career { color: var(--sepia); }
 
 /* Journey stamps */
@@ -167,9 +167,10 @@ blockquote { margin: 0 0 .8rem; padding: .2rem 0 .2rem 1rem; border-left: 3px so
 .atlas .route-upcoming { stroke: var(--plum); stroke-dasharray: 2 3; }
 .atlas .lbl text { font: 9px var(--type); fill: var(--sepia); letter-spacing: .08em; }
 .pin { --c: var(--navy); cursor: pointer; outline: none; transition: opacity .25s; }
-.pin-refactoring { --c: var(--burgundy); }
-.pin-ai-first-sdlc { --c: var(--green); }
-.pin-people-first { --c: var(--teal); }
+.pin-modern-java { --c: var(--navy); }
+.pin-staying-current { --c: var(--burgundy); }
+.pin-architecture { --c: var(--teal); }
+.pin-java-ai { --c: var(--green); }
 .pin-career { --c: var(--sepia); }
 .pin-upcoming { --c: var(--plum); }
 .pin circle { fill: var(--c); stroke: #fbf3e1; stroke-width: 1.4; transition: r .15s; }
@@ -212,9 +213,10 @@ blockquote { margin: 0 0 .8rem; padding: .2rem 0 .2rem 1rem; border-left: 3px so
 .stamp:nth-child(3n) { transform: rotate(-.4deg); }
 .stamp:hover { transform: rotate(0) scale(1.02); }
 .stamp[hidden] { display: none; }
-.stamp-refactoring { --c: var(--burgundy); }
-.stamp-ai-first-sdlc { --c: var(--green); }
-.stamp-people-first { --c: var(--teal); }
+.stamp-modern-java { --c: var(--navy); }
+.stamp-staying-current { --c: var(--burgundy); }
+.stamp-architecture { --c: var(--teal); }
+.stamp-java-ai { --c: var(--green); }
 .stamp-career { --c: var(--sepia); }
 .stamp.is-upcoming { --c: var(--plum); background: #fcf8fd; outline-color: #fcf8fd; }
 .stamp-open { --c: var(--brass); background: transparent; outline-color: var(--paper); }

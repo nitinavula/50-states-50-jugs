@@ -1,14 +1,14 @@
-baseURL = "https://80jugs.thecommunity.dev/"
+baseURL = "https://nitinavula.github.io/50-states-50-jugs/"
 locale = "en-US"
-title = "Around the World in 80 JUGs"
+title = "50 States and 50 JUGs"
 disableKinds = ["taxonomy", "term", "rss", "section", "page"]
 
 [params]
-  description = "Luiz Real and guests visit Java User Groups around the world to help developers become better software engineers in the age of AI."
-  goal = 80
-  repo = "https://github.com/lgsreal/around-the-world-in-80-jugs"
+  description = "Nitin Avula and guests visit Java User Groups across all 50 US states and the global Java community to share modern Java in the trenches, enterprise architecture, AI, and engineering leadership."
+  goal = 50
+  repo = "https://github.com/nitinavula/50-states-50-jugs"
   # Who is travelling — used on the title page, buttons, contact text and issue notices
-  firstName = "Luiz"
-  email = "luiz@luizreal.com"
-  kicker = "Being the Voyage of Mr. Luiz Real & Companions"
-  lede = "Luiz Real and guests visit Java User Groups around the world — virtually or in person — to help developers become better software engineers in the age of AI."
+  firstName = "Nitin"
+  email = "avula.nitin@gmail.com"
+  kicker = "Being the Journey of Nitin Avula & Companions"
+  lede = "Nitin Avula and guests visit Java User Groups across 50 states and beyond — virtually or in person — exploring modern Java in the trenches, scalable enterprise architecture, AI, and technical career growth."

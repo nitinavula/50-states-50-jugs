@@ -1,14 +1,13 @@
 resources:
-  - { label: "Kickstart Software Engineering Fundamentals", note: "Book by Luiz Real", url: "https://luizreal.com/book-swe" }
-  - { label: "Java Web Internals", note: "Book by Professor Isidro", url: "https://www.packtpub.com/en-us/product/java-web-internals-9781835881491" }
-  - { label: "Java Fullstack 2027", note: "Ebook by Vincent Vauban", url: "https://javafullstack2027.mystrikingly.com/" }
+  - { label: "Nitin Avula's Substack Newsletter", note: "Articles on Enterprise Java, Distributed Systems, AI & Tech Leadership", url: "https://nitinavula.substack.com/" }
+  - { label: "Garden State JUG Speaker Profile", note: "Nitin Avula's speaker bio and session details", url: "https://gsjug.org/profiles/nitin-avula.html" }
+  - { label: "Java 26 and 27 in the Trenches (GSJUG Recording)", note: "Full talk recording on YouTube", url: "https://www.youtube.com/watch?v=Zl_ArSWRnN4" }
   - { label: "Dev Career Masterplan", note: "Book by Bruno Souza and Heather VanCura", url: "https://www.careermasterplan.dev/" }
-  - { label: "Essential Data Structures and Algorithms in Java", note: "Book by Joseph Su", url: "https://a.co/d/01Ks0z7b" }
+  - { label: "All Links & Resources", note: "Nitin Avula's Linktree hub", url: "https://linktr.ee/nitin.avula" }
 contact:
-  - { label: GitHub, value: "@lgsreal", url: "https://github.com/lgsreal" }
-  - { label: LinkedIn, value: "in/lgsreal", url: "https://www.linkedin.com/in/lgsreal/" }
-  - { label: X / Twitter, value: "@lgsreal", url: "https://x.com/lgsreal" }
-  - { label: YouTube, value: "@lgsreal", url: "https://www.youtube.com/@lgsreal" }
-  - { label: Email, value: "luiz@luizreal.com", url: "mailto:luiz@luizreal.com" }
-  - { label: Website, value: "luizreal.com", url: "https://luizreal.com" }
-  - { label: Blog, value: "thecommunity.dev", url: "https://thecommunity.dev" }
+  - { label: GitHub, value: "@nitinavula", url: "https://github.com/nitinavula" }
+  - { label: LinkedIn, value: "in/nitin-avula", url: "https://www.linkedin.com/in/nitin-avula-22a14b40/" }
+  - { label: X / Twitter, value: "@nitin_avula", url: "https://x.com/nitin_avula" }
+  - { label: Substack, value: "nitinavula.substack.com", url: "https://nitinavula.substack.com/" }
+  - { label: Linktree, value: "linktr.ee/nitin.avula", url: "https://linktr.ee/nitin.avula" }
+  - { label: Email, value: "avula.nitin@gmail.com", url: "mailto:avula.nitin@gmail.com" }

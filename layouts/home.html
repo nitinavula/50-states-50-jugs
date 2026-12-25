@@ -25,10 +25,10 @@
   <div class="title-page">
     {{ partial "balloon.html" "balloon" }}
     <p class="kicker">{{ site.Params.kicker }}</p>
-    <h1>Around the World<br><span class="in">in</span> <span class="eighty">{{ $goal }}</span> JUGs</h1>
+    <h1><span class="goal">{{ $goal }}</span> States<br><span class="in">and</span> <span class="goal">{{ $goal }}</span> JUGs</h1>
     <p class="ornament" aria-hidden="true">❦ ✦ ❦</p>
     <p class="lede">{{ site.Params.lede }}</p>
-    <p class="motto"><strong>AI is a tool.</strong> Engineers with strong fundamentals can guide it, review its output, and use it responsibly. Start asking the right questions.</p>
+    <p class="motto"><strong>Staying current is a craft.</strong> Practical modern Java, scalable enterprise architecture, AI, and engineering leadership — shared one JUG at a time.</p>
 
     <div class="voyage" role="group" aria-label="Progress">
       <p class="voyage-count"><span class="big">{{ $count }}</span> / {{ $goal }} JUGs visited{{ if gt $upcoming 0 }} · <span class="upcoming-count">{{ $upcoming }} upcoming</span>{{ end }}</p>
@@ -37,7 +37,7 @@
         {{ if gt $upcoming 0 }}<div class="track-upcoming" style="left: {{ $pct }}%; width: {{ $upPct }}%"></div>{{ end }}
         <span class="track-marker" style="left: {{ $pct }}%">{{ partial "balloon.html" "mini" }}</span>
       </div>
-      <div class="track-scale" aria-hidden="true">{{ range seq 0 20 $goal }}<span>{{ . }}</span>{{ end }}</div>
+      <div class="track-scale" aria-hidden="true">{{ range seq 0 10 $goal }}<span>{{ . }}</span>{{ end }}</div>
     </div>
 
     <div class="cta-row">
@@ -51,18 +51,18 @@
   <section id="mission" class="chapter">
     <p class="chapter-no">Chapter I</p>
     <h2>The Mission</h2>
-    <p>AI is changing how software is written, but it does not replace the engineer. This voyage exists to strengthen the fundamentals that never go out of style — and to celebrate the global Java community, one JUG, country, and culture at a time.</p>
+    <p>Java evolves on a rapid six-month cadence while enterprise systems take on new challenges across distributed cloud infrastructure and AI. <strong>50 States and 50 JUGs</strong> is a journey across Java User Groups in all 50 US states and the broader Java community — sharing battle-tested lessons from two decades in enterprise Java and helping experienced developers grow their visibility, confidence, and technical leadership.</p>
     <ul class="pillars">
-      <li><strong>Software design</strong> code that is easy to change</li>
-      <li><strong>Design patterns</strong> proven solutions, used with judgment</li>
-      <li><strong>Java</strong> the language and its ecosystem</li>
-      <li><strong>Testing</strong> confidence and safe refactoring</li>
-      <li><strong>Architecture</strong> trade-offs and boundaries</li>
-      <li><strong>Security</strong> safe by design, not an afterthought</li>
-      <li><strong>Debugging</strong> understanding, not guessing</li>
-      <li><strong>Requirements</strong> the right questions first</li>
-      <li><strong>Critical thinking</strong> including about AI answers</li>
-      <li><strong>Career</strong> growing your skills, visibility and impact</li>
+      <li><strong>Modern Java</strong> practical JDK 26 &amp; 27 features in the trenches</li>
+      <li><strong>Staying Current</strong> navigating the 6-month cadence safely</li>
+      <li><strong>Enterprise Architecture</strong> distributed systems built to scale</li>
+      <li><strong>Spring &amp; Ecosystem</strong> modern frameworks in production</li>
+      <li><strong>Cloud Infrastructure</strong> resilient cloud-native deployments</li>
+      <li><strong>Java &amp; AI</strong> bridging enterprise systems with GenAI</li>
+      <li><strong>JVM Performance</strong> GC, memory footprint &amp; AOT caching</li>
+      <li><strong>Security &amp; Integrity</strong> post-quantum TLS &amp; runtime hygiene</li>
+      <li><strong>Tech Leadership</strong> mentorship, trade-offs &amp; communication</li>
+      <li><strong>Career &amp; Visibility</strong> growing into leads, architects &amp; managers</li>
     </ul>
   </section>
 
@@ -79,9 +79,9 @@
         <button type="button" class="btn btn-small copy-btn" data-copy="abstract-{{ $talk.key }}">Copy abstract</button>
         {{ if eq $i 0 }}
         <ul class="expect">
-          <li><strong>Practical</strong> — habits and examples you can apply right away.</li>
-          <li><strong>Community-oriented</strong> — an open conversation with room for questions.</li>
-          <li><strong>For all levels</strong> — from students to senior engineers and tech leads.</li>
+          <li><strong>In the trenches</strong> — real-world examples and pragmatic upgrade strategies you can apply right away.</li>
+          <li><strong>Community-oriented</strong> — an interactive session with plenty of room for Q&amp;A and war stories.</li>
+          <li><strong>For all levels</strong> — valuable for mid-level developers, senior Java engineers, architects, and tech leads.</li>
           <li><strong>In English</strong> — all sessions are delivered in English.</li>
         </ul>
         {{ end }}
@@ -99,7 +99,7 @@
   <section id="journey" class="chapter">
     <p class="chapter-no">Chapter III</p>
     <h2>The Journey</h2>
-    <p>Every stamp is a stop on the voyage. Filter by route:</p>
+    <p>Every stamp is a stop on the journey. Filter by route:</p>
     <div class="filters" role="toolbar" aria-label="Filter stops by topic">
       <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button>
       {{ range $talks }}<button type="button" class="chip" data-filter="{{ .key }}" aria-pressed="false">{{ .label }}</button>{{ end }}
@@ -123,7 +123,7 @@
       <li class="stamp stamp-open" data-topic="open">
         <p class="stamp-date">Date TBA</p>
         <h3 class="stamp-jug">Your JUG here?</h3>
-        <p class="stamp-place">Anywhere on the map</p>
+        <p class="stamp-place">Any of the 50 states &amp; beyond</p>
         <p class="stamp-foot"><a href="#invite">Invite us →</a></p>
       </li>
     </ol>
@@ -150,7 +150,7 @@
 
   <section id="invite" class="chapter">
     <p class="chapter-no">Chapter V</p>
-    <h2>Join the Voyage</h2>
+    <h2>Join the Journey</h2>
 
     <details class="fold">
       <summary>For JUG organizers — invite {{ site.Params.firstName }} to your JUG</summary>
@@ -158,14 +158,14 @@
         <dl class="facts">
           <dt>Talk</dt><dd><em>{{ (index $talks 0).title }}</em> — or one of the other talks above</dd>
           <dt>Duration</dt><dd>Flexible — suggested 45–60 minutes plus Q&amp;A</dd>
-          <dt>Format</dt><dd>Online talk or fireside chat, optionally with a guest co-speaker</dd>
-          <dt>Streaming</dt><dd>Your JUG's usual platform (Zoom, Google Meet, StreamYard, YouTube Live…). Send the link and a quick tech-check slot by email in advance. Recording is welcome if your JUG allows it.</dd>
+          <dt>Format</dt><dd>Online or in-person talk, or fireside chat, optionally with a guest co-speaker</dd>
+          <dt>Streaming / Venue</dt><dd>Your JUG's usual platform (Zoom, Google Meet, StreamYard, YouTube Live…) or local meetup venue. Send the link or venue details and a quick tech-check slot by email in advance. Recording is welcome if your JUG allows it.</dd>
           <dt>Time zones</dt><dd>Propose a few dates/times in your local time zone with the UTC offset.</dd>
-          <dt>Language</dt><dd>English only.</dd>
+          <dt>Language</dt><dd>English.</dd>
         </dl>
         <ol class="steps">
           <li>Open a JUG invitation issue — the form asks for everything below.</li>
-          <li>Include JUG name, city/country, proposed dates and times (with time zone), expected audience, streaming platform, and a public organizer contact (GitHub handle or profile).</li>
+          <li>Include JUG name, city/US state (or country), proposed dates and times (with time zone), expected audience, streaming platform or venue, and a public organizer contact (GitHub handle or profile).</li>
           <li>Optionally, suggest a guest co-speaker — e.g. a JUG leader or Java Champion from your JUG.</li>
           <li>{{ site.Params.firstName }} will reply to confirm details and add your JUG to the journey.</li>
         </ol>
@@ -177,12 +177,12 @@
     <details class="fold" id="be-a-guest">
       <summary>For potential guests — become a travelling companion</summary>
       <div class="fold-body">
-        <p>Java Champions, JUG leaders, speakers, authors, and practitioners who care about fundamentals are welcome as co-speakers. Sessions are usually a <strong>live conversation</strong>, so no fancy slides are needed. You may share a call to action (your book, community, or project), but the session is not a commercial one.</p>
+        <p>Java Champions, JUG leaders, speakers, authors, and enterprise practitioners are welcome as co-speakers or special guests. Sessions can be a co-presented talk or a <strong>live conversation</strong>, so fancy slides aren't required. You may share a community call to action (your book, newsletter, community, or open-source project), provided the session stays non-commercial.</p>
         <p class="past-label">Topics that fit the mission:</p>
         <ul class="topics">
-          <li>Software design &amp; clean code</li><li>Modern Java &amp; the JVM</li><li>Testing &amp; TDD</li>
-          <li>Architecture &amp; trade-offs</li><li>Debugging &amp; observability</li><li>Requirements &amp; communication</li>
-          <li>Reviewing AI-generated code</li><li>Career growth in the age of AI</li><li>Growing developer communities</li>
+          <li>Modern Java (JDK 26 &amp; 27)</li><li>Staying current in the trenches</li><li>Distributed systems &amp; scale</li>
+          <li>Spring &amp; cloud architecture</li><li>Enterprise Java &amp; GenAI</li><li>JVM performance &amp; security</li>
+          <li>Technical leadership</li><li>Career growth &amp; visibility</li><li>Growing Java communities</li>
         </ul>
         <p class="muted">Issues are public. Don't include phone numbers, personal emails, addresses or meeting passwords. Send private details to <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a> once {{ site.Params.firstName }} replies.</p>
         <a class="btn btn-primary" href="{{ $issues }}?template=guest-proposal.yml" target="_blank" rel="noopener">Propose yourself as a guest</a>
@@ -195,7 +195,7 @@
     <h2>Travel Library</h2>
     <ul class="library">
       {{ range hugo.Data.links.resources }}<li><a href="{{ .url }}" target="_blank" rel="noopener"><em>{{ .label }}</em></a> — {{ .note }}</li>{{ end }}
-      <li class="muted">More recommended materials will be added along the journey.</li>
+      <li class="muted">More recordings, articles, and recommended materials will be added along the journey.</li>
     </ul>
   </section>
 
@@ -210,7 +210,7 @@
 </main>
 
 <footer class="colophon">
-  <p>Inspired by Jules Verne's <em>Around the World in Eighty Days</em> (1872).</p>
+  <p><strong>50 States and 50 JUGs</strong> — Connecting Java User Groups across the United States and beyond, one community at a time.</p>
   <p><a href="{{ site.Params.repo }}" target="_blank" rel="noopener">Source on GitHub</a> · <a href="{{ site.Params.repo }}/blob/main/FORKING.md" target="_blank" rel="noopener">Start your own journey</a> · MIT License</p>
 </footer>
 {{ end }}

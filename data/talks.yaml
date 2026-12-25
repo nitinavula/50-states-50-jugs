@@ -1,47 +1,49 @@
 # The first talk is the featured one. `key` matches `topic` in data/journey.yaml.
 talks:
-  - key: fundamentals
-    label: Fundamentals
-    title: How to Become a Better Software Engineer in the Age of AI
+  - key: modern-java
+    label: Modern Java
+    title: "Java 26 and 27 in the Trenches: New Features and the Art of Staying Current"
+    aka: 'Also presented as "Java 26 in the Trenches: New Features and the Art of Staying Current".'
     abstract: >-
-      AI assistants can generate code in seconds, but writing code was never the hardest part of
-      software engineering. Understanding problems, designing solutions, testing behavior, debugging
-      failures, and making sound architectural decisions still depend on the engineer. In this session,
-      Luiz Real explores how developers can grow into better software engineers in the age of AI by
-      strengthening their fundamentals. You will learn why AI is a powerful tool rather than a
-      replacement for engineering judgment, how strong fundamentals help you guide and review
-      AI-generated work, and practical habits you can apply right away in your day-to-day work.
-  - key: refactoring
-    label: Refactoring
-    title: "Refactor Today: Build Faster Tomorrow"
-    aka: 'Also presented as "Refactoring in Java", "Refactoring for the Future", and "Myths and Truths about Refactoring".'
+      Java's rapid six-month release cadence delivers a steady stream of runtime optimizations,
+      language refinements, and security hardening — yet balancing fast-moving JDK releases with
+      enterprise production stability is no small feat. In this session, Nitin Avula takes a
+      practical, "in the trenches" look at what is new in Java 26 and Java 27 — from HTTP/3 support
+      in HttpClient, AOT object caching, G1 throughput improvements, and compact object headers to
+      stricter final-field integrity, post-quantum TLS, structured concurrency, and primitive
+      pattern matching. You will also learn pragmatic strategies for staying current across LTS and
+      feature releases without burning out your team or breaking production.
+  - key: staying-current
+    label: Staying Current
+    title: "The Art of Staying Current"
     abstract: >-
-      Refactoring isn’t just cleaning code — it’s preparing it for what’s next. In this session,
-      Luiz Real shows how small refactoring steps can make your Java projects easier to maintain,
-      ready for new features, and more enjoyable to work on. Real examples, simple techniques, and
-      insights you can apply right away.
-  - key: ai-first-sdlc
-    label: AI-First SDLC
-    title: "The Future of Java Development: An AI-First SDLC"
+      With new JDK releases every six months, cloud-native shifts, and rapid advances in AI, how do
+      busy enterprise engineers stay sharp without chasing every passing trend? Drawing on over two
+      decades of enterprise Java experience, Nitin Avula shares a practical framework for continuous
+      learning, validating new platform capabilities safely in enterprise pipelines, and building
+      sustainable habits that keep both your codebase and your engineering career ahead of the curve.
+  - key: architecture
+    label: Architecture
+    title: "Scalable Enterprise Java: Distributed Systems and Cloud Architecture in Practice"
     abstract: >-
-      Writing code is only a small part of modern software development. In this talk, we will explore
-      how an AI-First approach redefines the entire SDLC for Java applications, showing how developers
-      can leverage AI at every stage of the process to increase productivity, quality, and delivery
-      capabilities without compromising critical thinking or sound engineering practices.
-  - key: people-first
-    label: People-First
-    title: "People-First Software Engineering: 10x Your Team's Delivery with AI Agents"
+      Designing enterprise systems that remain resilient, observable, and maintainable at scale
+      requires more than picking the latest framework. In this session, Nitin Avula shares
+      real-world architectural patterns and lessons learned from two decades of building large-scale
+      distributed Java and Spring systems — covering service boundaries, cloud infrastructure
+      scaling, modernizing legacy environments, and making pragmatic architectural trade-offs that
+      stand up in production.
+  - key: java-ai
+    label: Java & AI
+    title: "Bridging Enterprise Java Architecture and Generative AI"
     abstract: >-
-      AI adoption often starts with individuals, but real impact happens when knowledge and practices
-      spread across the team. This session explores a People-First approach to using AI agents
-      throughout the software development lifecycle. Learn how strong engineering fundamentals and
-      context engineering help Java developers move beyond vibe coding and work more effectively with
-      AI agents. Explore how harness engineering can turn those practices into a repeatable team
-      capability, supporting AI adoption at scale and accelerating software delivery.
+      Moving Generative AI from a quick prototype into a mission-critical enterprise environment
+      requires architectural discipline, security, governance, and reliability. In this session,
+      Nitin Avula explores how Java and Spring engineering teams can integrate AI capabilities into
+      established enterprise architectures — combining proven distributed-systems fundamentals with
+      modern AI patterns to deliver real value safely at scale.
   - key: career
-    label: Career
-    title: Grow Your Dev Career Building Visibility in the Java Community
-    aka: 'Also presented as "Developer Career Growth in the AI Age", "3 Actions You Should Take to Get Visible", and "Beyond Code: Building a Personal Brand That Creates Opportunities".'
+    label: Leadership & Career
+    title: "Beyond Senior Dev: Growing Visibility, Confidence, and Impact as a Java Engineering Leader"
     abstract: |-
-      Growing your Java career is not only about writing great code — it’s about connecting, sharing, and showing up. In this talk, Luiz Real shares three simple but powerful actions every developer can take to grow their skills, get recognized, and open doors to new opportunities.
-      You’ll learn how sharing knowledge helps you master your craft, how building real relationships accelerates your growth, and how participating in communities can transform your professional journey — while having fun along the way.
+      For experienced Java developers with 10+ years in the industry, the leap to Tech Lead, Principal Engineer, Enterprise Architect, or Engineering Manager isn't achieved by writing more code alone. In this talk, Nitin Avula shares actionable strategies for creating professional visibility, building high-trust relationships, sharpening technical communication, and leading with confidence.
+      You'll learn how sharing knowledge, mentoring others, and showing up in developer communities can transform your confidence and unlock senior technical leadership opportunities.
