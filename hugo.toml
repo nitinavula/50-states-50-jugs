@@ -1,4 +1,4 @@
-baseURL = "https://nitinavula.github.io/50-states-50-jugs/"
+baseURL = "https://50states.theatomicdeveloper.com/"
 locale = "en-US"
 title = "50 States and 50 JUGs"
 disableKinds = ["taxonomy", "term", "rss", "section", "page"]
