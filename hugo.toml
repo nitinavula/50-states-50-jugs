@@ -1,4 +1,7 @@
+# For check-in use this line.
 baseURL = "https://50states.theatomicdeveloper.com/"
+# For local testing use this line.
+#baseURL = "https://nitinavula.github.io/50-states-50-jugs/"
 locale = "en-US"
 title = "50 States and 50 JUGs"
 disableKinds = ["taxonomy", "term", "rss", "section", "page"]
