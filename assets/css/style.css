@@ -112,9 +112,9 @@ code {
   position: absolute; top: 0; left: 0; right: 0; height: 6px;
   background: linear-gradient(90deg, var(--accent) 0%, var(--accent-mid) 28%, var(--amber-bright) 55%, var(--coral) 80%, var(--cobalt) 100%);
 }
-.balloon { width: 86px; height: 115px; animation: float 6s ease-in-out infinite; filter: drop-shadow(0 6px 10px rgba(42, 101, 105, .16)); }
-@keyframes float { 50% { transform: translateY(-7px) rotate(1.5deg); } }
-@media (prefers-reduced-motion: reduce) { .balloon { animation: none; } html { scroll-behavior: auto; } }
+.eagle { width: 138px; height: 118px; display: block; margin: 0 auto .15rem; animation: soar 6s ease-in-out infinite; filter: drop-shadow(0 6px 12px rgba(42, 101, 105, .18)); }
+@keyframes soar { 50% { transform: translateY(-6px) scale(1.015); } }
+@media (prefers-reduced-motion: reduce) { .eagle { animation: none; } html { scroll-behavior: auto; } }
 .kicker {
   display: inline-block;
   font-family: var(--sans);
@@ -177,7 +177,8 @@ h1 .goal { color: var(--coral); }
   border: 1px solid var(--plum); border-radius: 999px;
 }
 .track-marker { position: absolute; top: -35px; transform: translateX(-50%); }
-.track-marker .mini { width: 25px; height: 33px; filter: drop-shadow(0 2px 4px rgba(18, 40, 42, .18)); }
+.track-marker .mini { width: 42px; height: 36px; display: block; filter: drop-shadow(0 2px 4px rgba(18, 40, 42, .2)); }
+.track-marker .mini .crest-bg { display: none; }
 .track-scale { display: flex; justify-content: space-between; font-family: var(--sans); font-weight: 600; font-size: .75rem; color: var(--muted); margin-top: .45rem; }
 
 /* Buttons */
@@ -415,10 +416,11 @@ blockquote {
 .pin:hover circle, .pin:focus-visible circle { r: 8; stroke: var(--amber-bright); stroke-width: 2.6; }
 .pin-upcoming:hover .pin-center, .pin-upcoming:focus-visible .pin-center { r: 1.8; stroke: none; stroke-width: 0; }
 .pin.is-dim { opacity: .18; }
-.atlas-balloon ellipse { fill: var(--coral); stroke: var(--ink); stroke-width: 1; }
-.atlas-balloon .stripe { fill: var(--amber-bright); }
-.atlas-balloon .rope { stroke: var(--ink); stroke-width: .8; }
-.atlas-balloon rect { fill: var(--basket); }
+.atlas-eagle .wings { fill: var(--accent); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+.atlas-eagle .tail { fill: #ffffff; stroke: var(--ink); stroke-width: .8; stroke-linejoin: round; }
+.atlas-eagle .shield { fill: var(--coral); stroke: var(--ink); stroke-width: .8; }
+.atlas-eagle .head { fill: #ffffff; stroke: var(--ink); stroke-width: .9; }
+.atlas-eagle .beak { fill: var(--amber-bright); stroke: var(--ink); stroke-width: .6; }
 .atlas .tip {
   position: absolute; z-index: 2; transform: translateY(12px);
   background: var(--ink); color: #f4faf8; border: 1px solid var(--accent-mid); border-radius: 8px;

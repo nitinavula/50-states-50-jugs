@@ -23,7 +23,7 @@
   </nav>
 
   <div class="title-page">
-    {{ partial "balloon.html" "balloon" }}
+    {{ partial "eagle.html" "eagle" }}
     <p class="kicker">{{ site.Params.kicker }}</p>
     <h1><span class="goal">{{ $goal }}</span> States<br><span class="in">and</span> <span class="goal">{{ $goal }}</span> JUGs</h1>
     <hr class="hero-rule" aria-hidden="true">
@@ -35,7 +35,7 @@
       <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="{{ $goal }}" aria-valuenow="{{ $count }}" aria-valuetext="{{ $count }} visited{{ if gt $upcoming 0 }}, {{ $upcoming }} upcoming{{ end }}" aria-label="JUGs visited">
         <div class="track-fill" style="width: {{ $pct }}%"></div>
         {{ if gt $upcoming 0 }}<div class="track-upcoming" style="left: {{ $pct }}%; width: {{ $upPct }}%"></div>{{ end }}
-        <span class="track-marker" style="left: {{ $pct }}%">{{ partial "balloon.html" "mini" }}</span>
+        <span class="track-marker" style="left: {{ $pct }}%">{{ partial "eagle.html" "mini" }}</span>
       </div>
       <div class="track-scale" aria-hidden="true">{{ range seq 0 10 $goal }}<span>{{ . }}</span>{{ end }}</div>
     </div>

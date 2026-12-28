@@ -101,9 +101,12 @@
       {{- end }}
       {{- end }}
       {{- with $pts }}{{ $p := index (last 1 .) 0 }}
-      <g class="atlas-balloon" aria-hidden="true" transform="translate({{ printf "%.1f" $p.x }} {{ printf "%.1f" $p.y }})">
-        <ellipse cx="0" cy="-30" rx="8" ry="9.5"/><path class="stripe" d="M-3,-30 Q0,-40 3,-30 Q0,-21 -3,-30"/>
-        <path class="rope" d="M-5,-23 L-2.5,-15 M5,-23 L2.5,-15"/><rect x="-2.8" y="-15" width="5.6" height="4"/>
+      <g class="atlas-eagle" aria-hidden="true" transform="translate({{ printf "%.1f" $p.x }} {{ printf "%.1f" $p.y }})">
+        <path class="wings" d="M-4,-20 C-8,-25 -13,-29 -17,-29 C-16,-25 -12,-22 -8,-20 L-13,-19 C-10,-16 -6,-15 -3,-16 L3,-16 C6,-15 10,-16 13,-19 L8,-20 C12,-22 16,-25 17,-29 C13,-29 8,-25 4,-20 Z"/>
+        <path class="tail" d="M-2.5,-15 L-4,-11 L0,-10 L4,-11 L2.5,-15 Z"/>
+        <path class="shield" d="M-3.2,-20 H3.2 V-15.5 Q0,-13 -3.2,-15.5 Z"/>
+        <circle class="head" cx="0.5" cy="-22.5" r="3"/>
+        <path class="beak" d="M3,-23.5 Q6,-23 5.5,-20.8 L3,-21.5 Z"/>
       </g>
       {{- end }}
       <g class="lbl" aria-hidden="true">
